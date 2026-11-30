@@ -1,47 +1,45 @@
 # Auto-generated mainland China public proxy subscription for Shadowrocket / Clash
 # Sources: ProxyScrape + monosans. Public proxies are untrusted and may disappear at any time.
 proxies:
-  - {name: "🇨🇳 上海 HTTP 01", type: http, server: 47.84.84.1, port: 3128}
-  - {name: "🇨🇳 上海 HTTP 02", type: http, server: 47.84.65.214, port: 3128}
-  - {name: "🇨🇳 北京 HTTP 03", type: http, server: 123.57.213.24, port: 3539}
-  - {name: "🇨🇳 北京 HTTP 04", type: http, server: 114.249.235.2, port: 8888}
+  - {name: "🇨🇳 上海 HTTP 01", type: http, server: 47.84.65.214, port: 3128}
+  - {name: "🇨🇳 上海 HTTP 02", type: http, server: 47.84.84.1, port: 3128}
+  - {name: "🇨🇳 上海 SOCKS4 03", type: socks4, server: 116.233.142.167, port: 1080}
+  - {name: "🇨🇳 北京 HTTP 04", type: http, server: 114.246.201.133, port: 8888}
   - {name: "🇨🇳 北京 HTTP 05", type: http, server: 114.249.211.90, port: 8888}
-  - {name: "🇨🇳 四川-成都 SOCKS4 06", type: socks4, server: 222.212.85.149, port: 5678}
-  - {name: "🇨🇳 安徽-合肥 SOCKS4 07", type: socks4, server: 61.191.119.134, port: 10800}
-  - {name: "🇨🇳 山东-济南 HTTP 08", type: http, server: 39.71.233.0, port: 1088}
-  - {name: "🇨🇳 广东-广州 SOCKS4 09", type: socks4, server: 183.6.57.161, port: 5678}
-  - {name: "🇨🇳 广东-广州 HTTP 10", type: http, server: 218.207.164.174, port: 7890}
-  - {name: "🇨🇳 广东-广州 HTTP 11", type: http, server: 183.236.232.160, port: 8080}
-  - {name: "🇨🇳 江苏-南京 HTTP 12", type: http, server: 180.125.216.109, port: 8118}
-  - {name: "🇨🇳 江苏-无锡 SOCKS4 13", type: socks4, server: 218.90.167.202, port: 1080}
-  - {name: "🇨🇳 浙江-杭州 HTTP 14", type: http, server: 118.31.2.38, port: 8999}
-  - {name: "🇨🇳 浙江-杭州 HTTP 15", type: http, server: 47.98.219.185, port: 8999}
-  - {name: "🇨🇳 浙江-杭州 HTTP 16", type: http, server: 120.55.169.40, port: 7890}
-  - {name: "🇨🇳 海南-海口 HTTP 17", type: http, server: 153.0.171.163, port: 8085}
-  - {name: "🇨🇳 辽宁-沈阳 HTTP 18", type: http, server: 221.202.27.194, port: 10807}
-  - {name: "🇨🇳 辽宁-沈阳 SOCKS5 19", type: socks5, server: 221.202.27.194, port: 10806}
+  - {name: "🇨🇳 北京 HTTP 06", type: http, server: 123.121.122.125, port: 8888}
+  - {name: "🇨🇳 山东-济南 HTTP 07", type: http, server: 140.246.125.194, port: 9099}
+  - {name: "🇨🇳 广东-广州 HTTP 08", type: http, server: 113.46.227.104, port: 2388}
+  - {name: "🇨🇳 广东-广州 SOCKS5 09", type: socks5, server: 221.176.85.227, port: 1080}
+  - {name: "🇨🇳 江苏-无锡 SOCKS4 10", type: socks4, server: 218.90.167.202, port: 1080}
+  - {name: "🇨🇳 浙江-杭州 HTTP 11", type: http, server: 118.31.2.38, port: 8999}
+  - {name: "🇨🇳 浙江-杭州 HTTP 12", type: http, server: 121.41.109.117, port: 8888}
+  - {name: "🇨🇳 浙江-杭州 HTTP 13", type: http, server: 47.98.219.185, port: 8999}
+  - {name: "🇨🇳 海南-海口 HTTP 14", type: http, server: 153.0.171.163, port: 8085}
+  - {name: "🇨🇳 辽宁-沈阳 HTTP 15", type: http, server: 221.202.27.194, port: 10807}
+  - {name: "🇨🇳 辽宁-沈阳 SOCKS5 16", type: socks5, server: 221.202.27.194, port: 10806}
+  - {name: "🇨🇳 陕西-西安 HTTP 17", type: http, server: 222.90.142.157, port: 10801}
+  - {name: "🇨🇳 陕西-西安 SOCKS4 18", type: socks4, server: 222.90.142.157, port: 10801}
 proxy-groups:
   - name: "🇨🇳 国内IP"
     type: select
     proxies:
       - "🇨🇳 上海 HTTP 01"
       - "🇨🇳 上海 HTTP 02"
-      - "🇨🇳 北京 HTTP 03"
+      - "🇨🇳 上海 SOCKS4 03"
       - "🇨🇳 北京 HTTP 04"
       - "🇨🇳 北京 HTTP 05"
-      - "🇨🇳 四川-成都 SOCKS4 06"
-      - "🇨🇳 安徽-合肥 SOCKS4 07"
-      - "🇨🇳 山东-济南 HTTP 08"
-      - "🇨🇳 广东-广州 SOCKS4 09"
-      - "🇨🇳 广东-广州 HTTP 10"
-      - "🇨🇳 广东-广州 HTTP 11"
-      - "🇨🇳 江苏-南京 HTTP 12"
-      - "🇨🇳 江苏-无锡 SOCKS4 13"
-      - "🇨🇳 浙江-杭州 HTTP 14"
-      - "🇨🇳 浙江-杭州 HTTP 15"
-      - "🇨🇳 浙江-杭州 HTTP 16"
-      - "🇨🇳 海南-海口 HTTP 17"
-      - "🇨🇳 辽宁-沈阳 HTTP 18"
-      - "🇨🇳 辽宁-沈阳 SOCKS5 19"
+      - "🇨🇳 北京 HTTP 06"
+      - "🇨🇳 山东-济南 HTTP 07"
+      - "🇨🇳 广东-广州 HTTP 08"
+      - "🇨🇳 广东-广州 SOCKS5 09"
+      - "🇨🇳 江苏-无锡 SOCKS4 10"
+      - "🇨🇳 浙江-杭州 HTTP 11"
+      - "🇨🇳 浙江-杭州 HTTP 12"
+      - "🇨🇳 浙江-杭州 HTTP 13"
+      - "🇨🇳 海南-海口 HTTP 14"
+      - "🇨🇳 辽宁-沈阳 HTTP 15"
+      - "🇨🇳 辽宁-沈阳 SOCKS5 16"
+      - "🇨🇳 陕西-西安 HTTP 17"
+      - "🇨🇳 陕西-西安 SOCKS4 18"
 rules:
   - MATCH,🇨🇳 国内IP
