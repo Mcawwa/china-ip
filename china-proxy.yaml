@@ -1,32 +1,32 @@
 # Auto-generated mainland China public proxy subscription for Shadowrocket / Clash
 # Sources: ProxyScrape + monosans. Public proxies are untrusted and may disappear at any time.
 proxies:
-  - {name: "🇨🇳 上海 HTTP 01", type: http, server: 150.158.47.232, port: 7890}
-  - {name: "🇨🇳 北京 HTTP 02", type: http, server: 123.121.108.103, port: 8888}
-  - {name: "🇨🇳 北京 HTTP 03", type: http, server: 123.121.102.241, port: 8888}
-  - {name: "🇨🇳 北京 HTTP 04", type: http, server: 111.192.26.166, port: 8888}
-  - {name: "🇨🇳 广东-广州 SOCKS5 05", type: socks5, server: 183.60.148.6, port: 20000}
-  - {name: "🇨🇳 广东-广州 HTTP 06", type: http, server: 59.36.172.219, port: 5004}
-  - {name: "🇨🇳 江苏-南京 HTTP 07", type: http, server: 180.125.216.109, port: 8118}
-  - {name: "🇨🇳 河南-郑州 HTTP 08", type: http, server: 42.236.82.248, port: 10808}
-  - {name: "🇨🇳 河南-郑州 SOCKS5 09", type: socks5, server: 42.236.82.248, port: 10808}
-  - {name: "🇨🇳 河南-郑州 SOCKS4 10", type: socks4, server: 42.236.82.248, port: 10808}
+  - {name: "🇨🇳 北京 HTTP 01", type: http, server: 114.246.204.21, port: 8888}
+  - {name: "🇨🇳 北京 HTTP 02", type: http, server: 114.246.193.173, port: 8888}
+  - {name: "🇨🇳 北京 HTTP 03", type: http, server: 114.246.170.131, port: 8888}
+  - {name: "🇨🇳 山东-青岛 HTTP 04", type: http, server: 47.104.170.144, port: 21056}
+  - {name: "🇨🇳 广东-广州 SOCKS4 05", type: socks4, server: 183.6.57.161, port: 5678}
+  - {name: "🇨🇳 广东-广州 HTTP 06", type: http, server: 113.46.227.104, port: 2388}
+  - {name: "🇨🇳 广东-广州 SOCKS5 07", type: socks5, server: 183.60.148.6, port: 20000}
+  - {name: "🇨🇳 江苏-无锡 SOCKS4 08", type: socks4, server: 218.90.167.205, port: 1080}
+  - {name: "🇨🇳 浙江-杭州 SOCKS5 09", type: socks5, server: 8.148.24.225, port: 9080}
+  - {name: "🇨🇳 浙江-杭州 SOCKS5 10", type: socks5, server: 8.148.24.225, port: 30005}
   - {name: "🇨🇳 海南-海口 HTTP 11", type: http, server: 153.0.171.163, port: 8085}
   - {name: "🇨🇳 重庆 SOCKS5 12", type: socks5, server: 113.249.111.67, port: 1080}
 proxy-groups:
   - name: "🇨🇳 国内IP"
     type: select
     proxies:
-      - "🇨🇳 上海 HTTP 01"
+      - "🇨🇳 北京 HTTP 01"
       - "🇨🇳 北京 HTTP 02"
       - "🇨🇳 北京 HTTP 03"
-      - "🇨🇳 北京 HTTP 04"
-      - "🇨🇳 广东-广州 SOCKS5 05"
+      - "🇨🇳 山东-青岛 HTTP 04"
+      - "🇨🇳 广东-广州 SOCKS4 05"
       - "🇨🇳 广东-广州 HTTP 06"
-      - "🇨🇳 江苏-南京 HTTP 07"
-      - "🇨🇳 河南-郑州 HTTP 08"
-      - "🇨🇳 河南-郑州 SOCKS5 09"
-      - "🇨🇳 河南-郑州 SOCKS4 10"
+      - "🇨🇳 广东-广州 SOCKS5 07"
+      - "🇨🇳 江苏-无锡 SOCKS4 08"
+      - "🇨🇳 浙江-杭州 SOCKS5 09"
+      - "🇨🇳 浙江-杭州 SOCKS5 10"
       - "🇨🇳 海南-海口 HTTP 11"
       - "🇨🇳 重庆 SOCKS5 12"
 rules:
