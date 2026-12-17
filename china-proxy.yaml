@@ -1,39 +1,27 @@
 # Auto-generated mainland China public proxy subscription for Shadowrocket / Clash
 # Sources: ProxyScrape + monosans. Public proxies are untrusted and may disappear at any time.
 proxies:
-  - {name: "🇨🇳 上海 SOCKS5 01", type: socks5, server: 124.221.234.100, port: 1080}
-  - {name: "🇨🇳 北京 HTTP 02", type: http, server: 103.139.212.87, port: 7890}
-  - {name: "🇨🇳 北京 HTTP 03", type: http, server: 111.201.121.112, port: 8888}
-  - {name: "🇨🇳 北京 HTTP 04", type: http, server: 111.201.97.187, port: 8888}
-  - {name: "🇨🇳 山东-济南 HTTP 05", type: http, server: 140.246.125.194, port: 9099}
-  - {name: "🇨🇳 广东-广州 HTTP 06", type: http, server: 58.254.153.146, port: 17981}
-  - {name: "🇨🇳 广东-广州 HTTP 07", type: http, server: 218.207.164.174, port: 7890}
-  - {name: "🇨🇳 广东-广州 HTTP 08", type: http, server: 39.129.25.66, port: 8060}
-  - {name: "🇨🇳 江苏-南京 SOCKS4 09", type: socks4, server: 122.96.62.178, port: 1080}
-  - {name: "🇨🇳 江苏-无锡 SOCKS4 10", type: socks4, server: 218.90.167.205, port: 1080}
-  - {name: "🇨🇳 浙江-杭州 HTTP 11", type: http, server: 8.148.23.173, port: 21056}
-  - {name: "🇨🇳 浙江-杭州 HTTP 12", type: http, server: 123.154.111.249, port: 8085}
-  - {name: "🇨🇳 浙江-杭州 SOCKS4 13", type: socks4, server: 115.236.37.105, port: 2411}
-  - {name: "🇨🇳 海南-海口 HTTP 14", type: http, server: 153.0.171.163, port: 8085}
-  - {name: "🇨🇳 湖北-武汉 SOCKS5 15", type: socks5, server: 58.48.84.30, port: 7302}
+  - {name: "🇨🇳 上海 SOCKS4 01", type: socks4, server: 58.33.109.114, port: 4145}
+  - {name: "🇨🇳 北京 HTTP 02", type: http, server: 123.121.134.74, port: 8888}
+  - {name: "🇨🇳 北京 HTTP 03", type: http, server: 111.201.97.187, port: 8888}
+  - {name: "🇨🇳 北京 HTTP 04", type: http, server: 139.227.221.198, port: 8085}
+  - {name: "🇨🇳 广东-广州 SOCKS4 05", type: socks4, server: 183.6.57.161, port: 5678}
+  - {name: "🇨🇳 广东-广州 HTTP 06", type: http, server: 113.46.227.104, port: 2388}
+  - {name: "🇨🇳 海南-海口 SOCKS5 07", type: socks5, server: 120.133.82.62, port: 44181}
+  - {name: "🇨🇳 海南-海口 HTTP 08", type: http, server: 153.0.171.163, port: 8085}
+  - {name: "🇨🇳 重庆 HTTP 09", type: http, server: 124.221.234.100, port: 1080}
 proxy-groups:
   - name: "🇨🇳 国内IP"
     type: select
     proxies:
-      - "🇨🇳 上海 SOCKS5 01"
+      - "🇨🇳 上海 SOCKS4 01"
       - "🇨🇳 北京 HTTP 02"
       - "🇨🇳 北京 HTTP 03"
       - "🇨🇳 北京 HTTP 04"
-      - "🇨🇳 山东-济南 HTTP 05"
+      - "🇨🇳 广东-广州 SOCKS4 05"
       - "🇨🇳 广东-广州 HTTP 06"
-      - "🇨🇳 广东-广州 HTTP 07"
-      - "🇨🇳 广东-广州 HTTP 08"
-      - "🇨🇳 江苏-南京 SOCKS4 09"
-      - "🇨🇳 江苏-无锡 SOCKS4 10"
-      - "🇨🇳 浙江-杭州 HTTP 11"
-      - "🇨🇳 浙江-杭州 HTTP 12"
-      - "🇨🇳 浙江-杭州 SOCKS4 13"
-      - "🇨🇳 海南-海口 HTTP 14"
-      - "🇨🇳 湖北-武汉 SOCKS5 15"
+      - "🇨🇳 海南-海口 SOCKS5 07"
+      - "🇨🇳 海南-海口 HTTP 08"
+      - "🇨🇳 重庆 HTTP 09"
 rules:
   - MATCH,🇨🇳 国内IP
